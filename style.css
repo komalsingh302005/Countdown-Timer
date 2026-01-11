@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    text-align: center;
+}
+
+.container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+.input-area {
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+#target-date-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    max-width: 300px;
+}
+
+#start-button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#start-button:hover {
+    background-color: #218838;
+}
+
+.timer-display {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.time-box {
+    background-color: #e9ecef;
+    color: #007bff;
+    padding: 15px 5px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 60px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.time-box span {
+    display: block;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.time-box p {
+    margin: 5px 0 0 0;
+    font-size: 0.8em;
+    color: #6c757d;
+}
+
+#message {
+    margin-top: 30px;
+    font-size: 1.2em;
+    color: #dc3545;
+    font-weight: bold;
+}
